@@ -13,7 +13,7 @@ Add it to your `.pre-commit-config.yaml`:
 
 ```yaml
   - repo: https://github.com/tox-dev/tox-toml-fmt
-    rev: v1.12.4
+    rev: v1.13.0
     hooks:
       - id: tox-toml-fmt
 ```
